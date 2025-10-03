@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto Php</title>
+</head>
+<body>
+    <form action="processa.php" method="post">
+        <h1>Formulario de contato</h1>
+        <label for="nome">Nome:</label><br />
+        <input type="text" id="nome" name="nome" required /><br /><br />
+        
+        <label>Sexo:</label><br />
+        <input type="radio" id="sexo_m" name="sexo" value="Masculino" required />
+        <label for="sexo_m">Masculino</label><br />
+        <input type="radio" id="sexo_f" name="sexo" value="Feminino" />
+        <label for="sexo_f">Feminino</label><br />
+        <input type="radio" id="sexo_o" name="sexo" value="Outro" />
+        <label for="sexo_o">Outro</label><br /><br />
+        
+        <label for="email">Email:</label><br />
+        <input type="email" id="email" name="email" required /><br /><br />
+        
+        <label for="assunto">Assunto:</label><br />
+        <input type="text" id="assunto" name="assunto" required /><br /><br />
+        
+        <label for="curso">Curso:</label><br />
+        <input type="text" id="curso" name="curso" required> /><br /><br />
+        
+        <label for="mensagem">Mensagem:</label><br />
+        <textarea id="mensagem" name="mensagem" rows="5" cols="40" required></textarea><br /><br />
+    
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+</html>
